@@ -29,10 +29,10 @@ import g140_healing_video from '../assets/Projects/G140/G140_HealingSkill.mp4';
 // FATE 项目
 import fate_img1 from '../assets/Projects/FATE/image56.png';
 import fate_img2 from '../assets/Projects/FATE/image66.png';
-import fate_gif1 from '../assets/Projects/FATE/image58.gif';
-import fate_gif2 from '../assets/Projects/FATE/image59.gif';
-import fate_gif3 from '../assets/Projects/FATE/image60.gif';
-import fate_gif4 from '../assets/Projects/FATE/image61.gif';
+import fate_gif1 from '../assets/Projects/FATE/image58.GIF';
+import fate_gif2 from '../assets/Projects/FATE/image59.GIF';
+import fate_gif3 from '../assets/Projects/FATE/image60.GIF';
+import fate_gif4 from '../assets/Projects/FATE/image61.GIF';
 import fate_video from '../assets/Projects/FATE/media8.mp4';
 
 // SKY 项目
@@ -57,7 +57,7 @@ import diablo_g2_video from '../assets/Projects/DiabloImmortal/media5.mp4';
 
 // 第三组效果
 import diablo_g3_img from '../assets/Projects/DiabloImmortal/image22.png';
-import diablo_g3_gif from '../assets/Projects/DiabloImmortal/image21.gif';
+import diablo_g3_gif from '../assets/Projects/DiabloImmortal/image21.GIF';
 import diablo_g3_video from '../assets/Projects/DiabloImmortal/media4.1.mp4';
 
 // 第四组效果（剩余）
